@@ -1,0 +1,43 @@
+[
+    {
+        "id": 1,
+        "name": "Double Beef Burger",
+        "price":  "₱200",
+        "image": "images/burger.png"
+    },
+
+    {
+        "id": 2,
+        "name": "Lechon Manok",
+        "price":  "₱280",
+        "image": "images/lechonmanok.jpg"
+    },
+
+    {
+        "id": 3,
+        "name": "Palabok ni Tiya Fe",
+        "price":  "₱250",
+        "image": "images/palabok.jpg"
+    },
+
+    {
+        "id": 1,
+        "name": "Hot Pizza",
+        "price":  "₱200",
+        "image": "images/pizza.png"
+    },
+
+    {
+        "id": 1,
+        "name": "Double Beef Burger",
+        "price":  "₱200",
+        "image": "images/burger.png"
+    },
+
+    {
+        "id": 1,
+        "name": "Double Beef Burger",
+        "price":  "₱200",
+        "image": "images/burger.png"
+    }
+]
